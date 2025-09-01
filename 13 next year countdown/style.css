@@ -1,0 +1,53 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lawngreen;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    width: 25%;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 0 10px 0px black;
+    border-radius:8px 8px 0 0;
+    overflow: hidden;
+
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: purple;
+    
+    color: white;
+    height: 4rem;
+}
+.year{
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#upcomming-year{
+    font-size: 4rem;
+    font-weight: bold;
+}
+.counter{
+    display: flex;
+    background-color: purple;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+}
+
+    

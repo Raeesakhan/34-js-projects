@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: khaki;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    box-shadow: 0 0 10px black;
+    border-radius: 5px;
+    background-color: white;
+    width: 30%;
+    text-align: center;
+}
+
+.header {
+    background-color: rgb(184, 85, 184);
+    padding: 5px 0;
+    border-radius: 5px 5px 0 0;
+    color: white;
+    margin-bottom: 1rem;
+}
+
+#input-label {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+#input{
+    width: 90%;
+    padding: 0.8rem;
+    border-radius: 4px;
+    border: 1px solid rgb(78, 77, 77);
+    margin-bottom: 1rem;
+}
+
+.output{
+font-size: larger;
+font-weight: bold;
+}

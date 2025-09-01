@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emi Calculator</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="heading1">EMI Calculator</h1>
+
+        <div>
+            <label for="text">Loan Amount</label>
+            <input type="number" id="loan-amount" placeholder="Enter Loan  Amount">
+        </div>
+
+        <div>
+            <label for="text">Interest Rate</label>
+            <input type="number" id="interest-rate" placeholder="Enter Interest Rate">
+        </div>
+
+        <div>
+            <label for="text">Months to pay</label>
+            <input type="number" id="months" placeholder="Enter Months to Pay">
+        </div>
+
+        <button id="button">Calculate</button>
+
+        <p id="result-para">Your Monthly Payment is <span id="result">000</span></p>
+    </div>
+</body>
+
+</html>

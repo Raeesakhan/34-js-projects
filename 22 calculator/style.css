@@ -1,0 +1,48 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.container {
+    width: 25%;
+    box-shadow: 0 0 10px 0 black;
+    border-radius: 10px;
+    background-color: white;
+    text-align: center;
+}
+
+#output {
+    margin: 1rem 0;
+    width: 90%;
+    padding: 1rem;
+    background-color: rgb(231, 231, 231);
+    border: none;
+    border-radius: 9px;
+    font-size: 1.5rem;
+    text-align: right;
+    font-weight: bolder;
+    color: gray;
+}
+
+button {
+  height: 3rem;
+  width: 3rem;
+    margin: 10px;
+    border: none;
+    border-radius: 50%;
+    font-weight: 700;
+    font-size: large;
+    box-shadow: 0 0 10px 0 gray;
+    color: black;
+    text-align: center;
+    
+}

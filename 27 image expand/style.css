@@ -1,0 +1,61 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    /* background-color: firebrick; */
+    gap: 1rem;
+    height: 100vh;
+    border: 5px solid black;
+}
+
+.inner-container {
+    width: 20%;
+    height: 90vh;
+    border: 2px solid black;
+    text-align: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    flex:1;
+    filter: grayscale(1);
+}
+
+h3 {
+    background-color: gray;
+    padding: 0.5rem;
+}
+.active{
+    flex: 6;
+    transition: all;
+    filter: grayscale(0);
+}
+
+#img-container1 {
+    object-fit: cover;
+    background-image: url(./img/cameron-peters-5fZzIIYX3Fw-unsplash.jpg);
+}
+
+#img-container2 {
+    background-image: url(./img/jonas-denil-T-1eEuhY1n0-unsplash.jpg);
+}
+
+#img-container3 {
+    background-image: url(./img/karsten-winegeart-dN8vU0QiuRQ-unsplash.jpg);
+}
+
+#img-container4 {
+    background-image: url(./img/kateryna-hliznitsova-c1It6OSqogw-unsplash.jpg);
+}
+
+#img-container5 {
+    background-image: url(./img/kevin-charit-QC8d5U4Iaek-unsplash.jpg);
+}
+
+#img-container6 {
+    background-image: url(./img/valentin-lacoste--9kGJ9rNXjM-unsplash.jpg);
+}

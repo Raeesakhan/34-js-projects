@@ -1,0 +1,30 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    /* position: relative; */
+    background-color: black;
+}
+
+h1 {
+    font-size: 9rem;
+    color: white;
+}
+
+.cursor {
+    /* border: 1px solid red; */
+    background: white;
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    color: white;
+    position: absolute;
+    mix-blend-mode: difference;
+}

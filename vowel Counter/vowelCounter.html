@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    </head>
+<body>
+     <h1> Vowel counter</h1>
+    <script >
+        console.log("hello")
+        let counter = 0;
+        let para = "my name is raeesa khan and i am a 25 year old  I AM A WEB DEVELOPER full stack developer."
+        
+        for(let i=0; i<=para.length; i++ ){
+            const vowel = ["a","e","i","o","o","A","E","I","O","U"];
+            if( vowel.includes(para[i])){
+                console.log(para[i])
+                counter++;
+            }
+        }
+        console.log(`there are ${counter} vowel in para`);
+        console.log(para)
+    </script>
+</body>
+</html>
